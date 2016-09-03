@@ -1,13 +1,13 @@
 
 fruit 
->banana
->>apple banana
->>custard banana 
->>ice cream banana
->>red banana
->papaya
->mango
->atemoya
+*banana
+**apple banana
+**custard banana 
+**ice cream banana
+**red banana
+*papaya
+*mango
+*atemoya
 vegetables 
 plants
 flowers
